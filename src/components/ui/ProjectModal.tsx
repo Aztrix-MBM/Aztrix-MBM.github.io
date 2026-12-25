@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import { Project } from '../../data/projects';
 import { IconArrowUpRight, IconGithub, IconClose, IconCheck } from './Icons';
 
@@ -33,7 +34,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
 
   if (!project) return null;
 
-  return (
+  return createPortal(
     <div
       className={`neo-modal-backdrop ${project ? 'is-open' : ''}`}
       onClick={onClose}
@@ -193,6 +194,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
           </div>
         </div>
       </div>
-    </div>
+    </div>,
+    document.body
   );
 };
