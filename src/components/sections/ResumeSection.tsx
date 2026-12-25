@@ -218,6 +218,32 @@ export const ResumeSection: React.FC = () => {
                       <li className="ref-resume-tech-line">Tech: React 18, TypeScript, Python 3.12, FastAPI, Supabase, PostgreSQL</li>
                     </ul>
                   </div>
+
+                  <div className="ref-resume-project-item">
+                    <h4 className="ref-resume-proj-title">
+                      Local-First Document RAG Assistant
+                    </h4>
+                    <ul className="ref-resume-bullet-list">
+                      <li>
+                        Built a 100% offline, privacy-first RAG assistant in .NET 8 &amp; Ollama supporting PDF, DOCX, PPTX, MD, and TXT
+                        with semantic cosine search, exact page citations, and English/Tamil Q&amp;A.
+                      </li>
+                      <li className="ref-resume-tech-line">Tech: C#, .NET 8, ASP.NET Core, Ollama (Llama 3.1), SQLite, PdfPig</li>
+                    </ul>
+                  </div>
+
+                  <div className="ref-resume-project-item">
+                    <h4 className="ref-resume-proj-title">
+                      Hackathon Time-Sync
+                    </h4>
+                    <ul className="ref-resume-bullet-list">
+                      <li>
+                        Developed a real-time team coordination workspace featuring sub-second WebSocket Kanban sync,
+                        sweep-line availability overlap computation, and a live IST countdown timer.
+                      </li>
+                      <li className="ref-resume-tech-line">Tech: React 19, Vite, FastAPI, WebSockets, PostgreSQL, SQLAlchemy</li>
+                    </ul>
+                  </div>
                 </div>
 
                 {/* TECHNICAL EXPERIENCE */}

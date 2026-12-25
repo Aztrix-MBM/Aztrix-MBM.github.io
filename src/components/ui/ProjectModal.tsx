@@ -78,7 +78,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
             <img
               src={project.image}
               alt={`Interface screenshot of ${project.title}`}
-              style={{ width: '100%', height: 'auto', display: 'block' }}
+              style={{ width: '100%', maxHeight: '440px', objectFit: 'contain', display: 'block', margin: '0 auto' }}
               loading="lazy"
             />
           </div>

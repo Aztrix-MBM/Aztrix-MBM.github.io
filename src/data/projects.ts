@@ -75,5 +75,59 @@ export const projectsData: Project[] = [
       architecture: "Decoupled full-stack architecture featuring a React 18 / Vite / TypeScript Claymorphism frontend hosted on Vercel CI/CD, communicating via JWT-authenticated REST APIs with a high-performance Python 3.12 / FastAPI backend deployed on Render, backed by Supabase PostgreSQL with connection pooling.",
       impact: "Live production deployment serving active student users with real-time study scheduling and exam readiness analytics."
     }
+  },
+  {
+    id: "local-rag-assistant",
+    title: "Local-First Document RAG Assistant",
+    categoryTag: "LOCAL RAG / AI",
+    category: "AI / GenAI",
+    oneLiner: "100% offline, privacy-first document Q&A assistant in .NET 8 & Ollama supporting PDF, DOCX, PPTX, MD, and TXT with exact citations.",
+    role: "Creator & AI Systems Engineer",
+    stack: ["C#", ".NET 8", "ASP.NET Core", "Ollama", "Llama 3.1", "SQLite", "PdfPig", "OpenXML"],
+    problemSolved: "Cloud AI document tools expose sensitive academic notes, contracts, and reports to external servers, while Ctrl+F only finds literal keywords instead of meaning. LocalRagAssistant runs parsing, embeddings, cosine vector search, and LLM generation 100% locally on Windows with zero external network calls.",
+    features: [
+      "Zero-Cloud Privacy Architecture: All PDF/Office parsing, nomic-embed-text embeddings, SQLite storage, and Llama 3.1 inference run offline on localhost",
+      "Multi-Format Document Ingestion: Parses .pdf (page-by-page via PdfPig), .pptx (slide-by-slide), .docx (heading sections via OpenXML), .md, and .txt with SHA-256 deduplication",
+      "Grounded Citations & Anti-Hallucination: Replies with exact file name and page/slide numbers, refusing to guess when facts are absent from uploaded docs",
+      "Bilingual English & Tamil Q&A: Supports querying documents in both English and Tamil with persistent SQLite chat history",
+      "Packaged Windows Executable: Distributed as a self-contained v1.0.0 Windows x64 release with minimal vanilla HTML/JS Web UI"
+    ],
+    image: "/images/local-rag-assistant.png",
+    liveUrl: "https://github.com/Aztrix-MBM/LocalRagAssistant/releases/tag/v1.0.0",
+    repoUrl: "https://github.com/Aztrix-MBM/LocalRagAssistant",
+    featured: true,
+    accentColor: "var(--color-green)",
+    details: {
+      overview: "A completely offline Retrieval-Augmented Generation (RAG) desktop web application engineered with C# and ASP.NET Core (.NET 8). Designed for students, researchers, and professionals who want semantic Q&A over private files without cloud leakage.",
+      architecture: "ASP.NET Core Minimal APIs orchestrating a sentence-aware chunker, local Ollama embedding & chat HTTP services, SQLite vector/history persistence via Microsoft.Data.Sqlite, and brute-force cosine similarity + keyword scoring.",
+      impact: "Packaged and released as v1.0.0 Windows x64 standalone build with automated unit test suite (LocalRagAssistant.Tests)."
+    }
+  },
+  {
+    id: "hackathon-time-sync",
+    title: "Hackathon Time-Sync",
+    categoryTag: "REAL-TIME WEB",
+    category: "Web App",
+    oneLiner: "Real-time team coordination workspace featuring sub-second WebSocket Kanban sync, sweep-line availability overlap, and live IST countdown.",
+    role: "Full-Stack & Real-Time Systems Developer",
+    stack: ["React 19", "Vite", "FastAPI", "WebSockets", "PostgreSQL", "SQLAlchemy", "JWT Auth", "Render"],
+    problemSolved: "Hackathon and college project teams waste 20–30 minutes across chaotic WhatsApp threads figuring out overlapping free times, task ownership, and remaining deadline hours. Hackathon Time-Sync unifies team availability, overlap computation, and live Kanban state in one workspace.",
+    features: [
+      "Sub-Second WebSocket Sync: Instant (<1s) team state updates across browsers via /ws/team/{team_id} with exponential backoff auto-reconnect",
+      "Sweep-Line Overlap Engine: Backend interval-sweep algorithm highlighting exact IST windows when all teammates are free simultaneously",
+      "Live Kanban Task Board: Real-time Todo / Doing / Done board with member assignment and one-click status transitions",
+      "Team Invite & Live IST Timer: Short invite-code onboarding paired with a 1-second synchronized countdown to hackathon submission",
+      "Full-Stack Production Auth: bcrypt password hashing, JWT authentication, SQLite dev / PostgreSQL prod via SQLAlchemy"
+    ],
+    image: "/images/hackathon-time-sync.png",
+    liveUrl: "https://hackathon-time-sync-web.onrender.com",
+    repoUrl: "https://github.com/Aztrix-MBM/hackathon-time-sync",
+    featured: true,
+    accentColor: "var(--color-pink)",
+    details: {
+      overview: "A real-time coordination hub purpose-built for 2–5 member hackathon and university project teams to compress coordination overhead from 30 minutes down to under 5 minutes.",
+      architecture: "React 19 + Vite SPA communicating over HTTPS REST APIs and authenticated WebSockets with a FastAPI Uvicorn backend and SQLAlchemy ORM backed by PostgreSQL on Render.",
+      impact: "Deployed live on Render (frontend static site + FastAPI WebSocket service + managed PostgreSQL) for active hackathon sprint coordination."
+    }
   }
 ];

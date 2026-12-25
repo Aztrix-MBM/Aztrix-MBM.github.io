@@ -78,7 +78,7 @@ export const personalData: PersonalInfo = {
   stats: [
     {
       label: "PROJECTS",
-      value: "2",
+      value: "4",
       sublabel: "Completed builds",
       color: "var(--color-yellow)",
       icon: "folder"
